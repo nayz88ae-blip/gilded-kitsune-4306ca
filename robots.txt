@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /thanks.html
+Disallow: /it/thanks.html
+Disallow: /ar/thanks.html
+Disallow: /404.html
+Disallow: /it/404.html
+Disallow: /ar/404.html
+Disallow: /api/
+Disallow: /.netlify/
+
+Sitemap: https://www.capecavez.it/sitemap.xml
